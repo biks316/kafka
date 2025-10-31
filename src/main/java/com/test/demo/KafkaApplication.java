@@ -8,7 +8,7 @@ public class KafkaApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(KafkaApplication.class, args);
-		System.out.print("hello biks what sup!!!");
+		System.out.print("hello biks what sup!!!....................");
 	}
 
 }
